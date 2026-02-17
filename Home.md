@@ -40,25 +40,17 @@
 ## 4. A Disciplina
 * **A disciplina**: [https://github.com/isel-leic-ls/2526-2-common/wiki](https://github.com/isel-leic-ls/2526-2-common/wiki)
 
-* **Objetivos**: 
-  * Javascript programing language; 
-  * Architecture of the world wide web
-  * understand the Hypertext Transfer Protocol (HTTP)
-  * client-side of web applications
-  * server-side of web applications
-  * web APIs 
-  * build concrete end-to-end web applications
-
 * **Tecnologias**: 
-  * JavaScript, supported in server-side by Node.js
-  * JavaScript, client-side by the browser engine
-  * Vscode
-  * Nodejs
-  * Git
+  * Java, JDK 21+
+  * [IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/)
+  * Graddle
+  * Git/GitHub
+  * Postgres/JDBC 
+  * Docker/
 
 ***
 ## 5. Avaliação
-* Group Project
+* Booking Project - Group of 3 students minimum
 
 * Evaluation of the project carried out during the semester.
   * Held after the end of classes.
