@@ -12,6 +12,10 @@
 > * 4.ª feira, 18h30-23h00 | [G.0.13 LS1](https://www.isel.pt/sites/default/files/PSH/202526sv/horarios/DEI_LEIC_2526_2S_260213.pdf)
 
 * **Objectives**: One of the objectives of this course is to provide students with experience and knowledge about the development and organization of medium-sized projects.
+* **Work plan**: 
+
+** Incremental development of a software project with four phases.
+** Laboratory classes to monitor the project, clarify doubts and present complementary topics, such as the use of JUnit for testing.
 
 ***
 ## 2. Teacher
