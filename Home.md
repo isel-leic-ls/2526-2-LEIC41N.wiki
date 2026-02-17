@@ -46,7 +46,7 @@
   * Graddle
   * Git/GitHub
   * Postgres/JDBC 
-  * Docker/
+  * Docker/Render
 
 ***
 ## 5. Avaliação
