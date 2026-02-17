@@ -1,7 +1,7 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 <br>
-<img src="https://github.com/isel-leic-ipw/2526i-IPW-LEIC31N/blob/ffb3e3f0725623f61aa857035b83b6ca46e1d320/qrcode_github.com.png" />
+<img src="https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/df80dd7e05aec5e6defdfd41c2ec9bfd21978965/qrcode_github.com.png" width="65%" height="65%"/>
 
 
 ***
