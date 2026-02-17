@@ -25,8 +25,6 @@
 ## 3. Ferramentas de suporte
 * **GitHub Disciplina**: [https://github.com/isel-leic-ls/2526-2-common/wiki)
 * **GitHub Turma**: [https://github.com/isel-leic-ls/2526-2-LEIC41N](https://github.com/isel-leic-ls/2526-2-LEIC41N)
-
-
 * **Moodle**: [https://2526moodle.isel.pt/course/view.php?id=9469](https://2526moodle.isel.pt/course/view.php?id=9469)
 * **Slack**: [https://app.slack.com/client/T09ESEMSRS4](https://app.slack.com/client/T09ESEMSRS4)
 * **Remoto**: tbd (Teams)
