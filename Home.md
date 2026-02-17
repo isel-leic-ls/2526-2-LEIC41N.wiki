@@ -6,14 +6,15 @@
 
 ***
 ## 1. LS - Laboratório de Software | 2025/2026
-* **Turma**: LEIC41N
+* **Class**: LEIC41N
 * **LS**: Laboratório de Software
-* **Periodo**: Turma da Noite
-* **Horário**:
+* **Schedule**: Turma da Noite
 > * 4.ª feira, 18h30-23h00 | [G.0.13 LS1](https://www.isel.pt/sites/default/files/PSH/202526sv/horarios/DEI_LEIC_2526_2S_260213.pdf)
 
+* **Objectives**: One of the objectives of this course is to provide students with experience and knowledge about the development and organization of medium-sized projects.
+
 ***
-## 2. Corpo Docente
+## 2. Teacher
 * **Turma Noite**: José Faustino
 * **Regime**: Trabalhador/Professor
 * **Setor**: 25 anos em IT setor da Banca e Seguros
@@ -53,6 +54,8 @@
 
 ***
 ## 5. Avaliação
+* Group Project
+
 * Evaluation of the project carried out during the semester.
   * Held after the end of classes.
   * 100% of the final grade.
