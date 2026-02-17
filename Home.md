@@ -59,6 +59,8 @@
 * Individual mid-term evaluation.
   * Obtaining a negative classification results in an oral discussion that decides on the continuation of the course.
 
+* Calendar - [https://github.com/isel-leic-ls/2526-2-common/wiki/Calendar](https://github.com/isel-leic-ls/2526-2-common/wiki/Calendar)
+
 * [Know more ...](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
 
 ***
