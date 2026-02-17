@@ -60,7 +60,7 @@
 * Individual mid-term evaluation.
   * Obtaining a negative classification results in an oral discussion that decides on the continuation of the course.
 
-[More at ...](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
+* [Know more ...](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
 
 ***
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
