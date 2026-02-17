@@ -1,7 +1,7 @@
-<img src="httpsx://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
+<img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 <br>
-<img src="httpsx://github.com/isel-leic-ls/2526-2-LEIC41N/blob/df80dd7e05aec5e6defdfd41c2ec9bfd21978965/qrcode_github.com.png" width="65%" height="65%"/>
+<img src="https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/df80dd7e05aec5e6defdfd41c2ec9bfd21978965/qrcode_github.com.png" width="65%" height="65%"/>
 
 
 ***
@@ -39,6 +39,13 @@
 ***
 ## 4. A Disciplina
 * **A disciplina**: [https://github.com/isel-leic-ls/2526-2-common/wiki](https://github.com/isel-leic-ls/2526-2-common/wiki)
+
+* **Topics**
+  * git ; gradle ; Testing
+  * HTTP ; Serialization
+  * SPA ; DOM
+  * Forms ; Events
+  * Hosting with Render
 
 * **Tecnologias**: 
   * Java, JDK 21+
