@@ -23,7 +23,7 @@
 
 ***
 ## 3. Ferramentas de suporte
-* **GitHub Disciplina**: [https://github.com/isel-leic-ls/2526-2-common/wiki)
+* **GitHub Disciplina**: [https://github.com/isel-leic-ls/2526-2-common/wiki](https://github.com/isel-leic-ls/2526-2-common/wiki)
 * **GitHub Turma**: [https://github.com/isel-leic-ls/2526-2-LEIC41N](https://github.com/isel-leic-ls/2526-2-LEIC41N)
 * **Moodle**: [https://2526moodle.isel.pt/course/view.php?id=9469](https://2526moodle.isel.pt/course/view.php?id=9469)
 * **Slack**: [https://app.slack.com/client/T09ESEMSRS4](https://app.slack.com/client/T09ESEMSRS4)
@@ -53,17 +53,14 @@
 
 ***
 ## 5. Avaliação
-* **Composição**: 
-```
-  100% [P]
+* Evaluation of the project carried out during the semester.
+  * Held after the end of classes.
+  * 100% of the final grade.
 
-  Details for each assessment component:
+* Individual mid-term evaluation.
+  * Obtaining a negative classification results in an oral discussion that decides on the continuation of the course.
 
-   * [P] Practical work
-     The individual grade for each group element will be determined in an oral discussions,
-     focused on the assignments carried out during the semester.
-```
-
+[More at ...](https://github.com/isel-leic-ls/2526-2-common/wiki/Introduction#evaluation)
 
 ***
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
