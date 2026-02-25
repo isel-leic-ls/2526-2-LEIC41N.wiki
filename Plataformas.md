@@ -13,7 +13,7 @@
 * [JDK 21+](https://www.oracle.com/java/technologies/downloads/#java21)
 * [IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/)
 * [Git](https://git-scm.com/)
-* [Detalhe do ambiente de trabalho](https://github.com/isel-leic-ls/2425-2-common/wiki/work-environment)
+* [Detalhe do ambiente de trabalho](https://github.com/isel-leic-ls/2526-2-common/wiki/work-environment)
 * [Não é para instalar o Gradle]
 
 ## Ferramentas [[+]](https://github.com/isel-leic-ls/2425-2-common/wiki/introduction#supporting-resources-methodologies-and-technologies)
