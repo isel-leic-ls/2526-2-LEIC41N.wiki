@@ -10,7 +10,7 @@
 * Postgres SQL
 
 ## Ambiente de trabalho
-* [JDK 21](http://java.sun.com/javase/downloads/)
+* [JDK 21+](https://www.oracle.com/java/technologies/downloads/#java21)
 * [IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/)
 * [Git](https://git-scm.com/)
 * [Detalhe do ambiente de trabalho](https://github.com/isel-leic-ls/2425-2-common/wiki/work-environment)
