@@ -16,6 +16,6 @@
 * [Detalhe do ambiente de trabalho](https://github.com/isel-leic-ls/2526-2-common/wiki/work-environment)
 * Automation tools for software development tasks - [Gradle](https://gradle.org/)
 * Platforms for tests - [JUnit](http://www.junit.org/)
-* PostgreSQL|[Download Page](https://www.postgresql.org/download/)
-* pgAdmin|[Download Page](https://www.pgadmin.org/download/)
+* PostgreSQL | [Download Page](https://www.postgresql.org/download/)
+* pgAdmin | [Download Page](https://www.pgadmin.org/download/)
 
