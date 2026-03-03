@@ -17,5 +17,4 @@
 |3. install IntelliJ |[IntelliJ](http://www.jetbrains.com/idea/download/)|
 |4. install PostgreSQL |[Download Page](https://www.postgresql.org/download/)|psql -version|
 |5. install PgAdmin |[Download Page](https://www.pgadmin.org/download/)||
-|||
 
