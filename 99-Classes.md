@@ -7,6 +7,7 @@
   1.  Setup do posto de trabalho
   1.  Preparação do ambiente para fase 0
   1.  Noções JDBC e SQL
+  1.  Dúvidas entrega fase 0
 
 ## 1. Setup do posto de trabalho
 |TASK|Link|TEST|
@@ -18,3 +19,4 @@
 |4. install PostgreSQL |[Download Page](https://www.postgresql.org/download/)|psql -version|
 |5. install PgAdmin |[Download Page](https://www.pgadmin.org/download/)||
 
+## 2. Preparação do ambiente para fase 0
