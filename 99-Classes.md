@@ -1,6 +1,9 @@
+# Aulas 
+(Mais recentes no topo)
+
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
-# Aulas (Mais recentes no topo)
+***
 
 # 04/03/2026 | Class #03
 ## Sumário
