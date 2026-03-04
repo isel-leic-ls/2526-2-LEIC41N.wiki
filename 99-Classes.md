@@ -27,7 +27,7 @@
 |-|-|-|
 |**Tools**|
 |1. Clone Repo Common|
-|2. Adicionar Repo do Grupo como Remote 
+|2. Adicionar Repo do Grupo como Remote | git pull --rebase origin main
 |3. Realizar instruções do [enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-0)
 || a. Perform the following operations only once for each group
 || b. Correct errors and add tests
