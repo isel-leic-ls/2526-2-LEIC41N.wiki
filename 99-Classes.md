@@ -33,3 +33,13 @@
 || b. Correct errors and add tests
 || c. Database configuration and connectivity test
 || d. Create tag
+
+## 3. Noções JDBC e SQL
+|TASK|Notes|TEST|
+|-|-|-|
+|**Tools**|
+|3. Realizar instruções do enunciado (cont.)
+|| c. Database configuration and connectivity test
+|| d. Create tag
+
+
