@@ -37,8 +37,8 @@
 |-|-|-|
 |**Tools**|
 |1. BD Relacional |
-|2. SQL (CRUD) |
-|3. Postgres CLI |
+|2. SQL (CRUD) + Commit/Rollback|
+|3. Postgres CLI | [CLI](https://github.com/isel-leic-ls/2526-2-common/wiki/PostgreSQL)
 |4. [JDBC] | https://github.com/isel-leic-ls/2526-2-common/wiki/JDBC
 |5. Realizar instruções do [enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-0) (Cont.)
 || a. Database configuration and connectivity test |
