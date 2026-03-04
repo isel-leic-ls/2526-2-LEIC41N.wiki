@@ -31,15 +31,17 @@
 |3. Realizar instruções do [enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-0)
 || a. Perform the following operations only once for each group
 || b. Correct errors and add tests
-|| c. Database configuration and connectivity test
-|| d. Create tag
 
 ## 3. Noções JDBC e SQL
 |TASK|Notes|TEST|
 |-|-|-|
 |**Tools**|
-|3. Realizar instruções do enunciado (cont.)
-|| c. Database configuration and connectivity test
-|| d. Create tag
+|1. BD Relacional |
+|2. SQL (CRUD) |
+|3. Postgres CLI |
+|4. [JDBC] | https://github.com/isel-leic-ls/2526-2-common/wiki/JDBC
+|5. Realizar instruções do [enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-0) (Cont.)
+|| a. Database configuration and connectivity test |
+|| b. Create tag |
 
 
