@@ -12,6 +12,12 @@
    * Postgres
    * Paginação (menos prioritário)
    * Price predictor (regressão linear, LLM, AI outro, calculo pode ser parcial, Justificação do modelo seguido...)
+   * Token de autenticação
+   * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
+  3. http4k
+  4. Data Domains
+  5. Data Mappers
+  6. Estrutura do projeto
   
 
 ***
