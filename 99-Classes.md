@@ -5,6 +5,17 @@
 
 ***
 
+# 11/03/2026 | Class #04
+## Sumário
+  1.  Enunciado do trabalho
+  1.  Recomendações sobre o trabalho
+   * Postgres
+   * Paginação (menos prioritário)
+   * Price predictor (regressão linear, LLM, AI outro, calculo pode ser parcial, Justificação do modelo seguido...)
+  
+
+***
+
 # 04/03/2026 | Class #03
 ## Sumário
   1.  Setup do posto de trabalho
