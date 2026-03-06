@@ -16,6 +16,7 @@
    * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
   3. http4k
   4. Data Domains
+  5. DTO
   5. Data Mappers
   6. Estrutura do projeto
   
