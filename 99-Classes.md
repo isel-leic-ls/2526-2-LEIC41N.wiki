@@ -14,6 +14,7 @@
   1. DTO
   1. Data Mappers
   1. Estrutura do projeto
+  1. Próxima aula remota / Teams
 
 ## Estrutura da aplicação
 1. [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1)
@@ -26,11 +27,7 @@
     * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
 
 1. **Arquitetura Alto nivel** - Layers (webapi -> services --> data)
-1. **Estrutura Alto nivel** - Packages e dependencias
-
-`courtsServer.kt -> courtsWebApi.kt -> courtsServices.kt -> courtsDataMem.kt`
-
-`courtsServer.kt -> usersWebApi.kt -> usersServices.kt -> usersDataMem.kt`
+1. **Estrutura Alto nivel** - [Info](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1#guidelines-for-design-and-implementation)
 
 ## API
 1. **REST**
