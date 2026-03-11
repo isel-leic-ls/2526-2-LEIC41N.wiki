@@ -37,7 +37,7 @@
 1. **VERBS** - GET, PUT, DELETE, POST, PATCH
 
 ## Http4k
-1. **Server** - [Sample](https://github.com/isel-leic-ls/2425-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt)
+1. **Server** - [Sample](https://github.com/isel-leic-ls/2526-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt)
 1. Routes
 1. Estrutura de um handler
  * Log
