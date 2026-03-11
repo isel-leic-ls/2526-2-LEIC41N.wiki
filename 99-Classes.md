@@ -22,7 +22,7 @@
   6. Estrutura do projeto
 
 ## Estrutura da aplicação
-1. ** [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1)
+1. [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1)
 1. **Arquitetura Alto nivel** - Layers (webapi -> services --> data)
 1. **Estrutura Alto nivel** - Packages e dependencias
 
