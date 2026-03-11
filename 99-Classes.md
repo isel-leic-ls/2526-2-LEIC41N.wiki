@@ -104,19 +104,6 @@ fun User.toResponse() = UserResponse(
 > A documentação da API (ficheiro yaml openAPI) deverá ser realizada manualmente
 
 
-> **Opção 1: Importar a App e fazer pedidos com a mesma.**
-
-Na prática é necessário importar a "app" com os vários routes. O mais simples é retirar a "app" dentro do main do courtsServer de forma que possa ser importado pela class de teste
-```gradle
-
-// When: A GET request is made for the club
-val request = Request(Method.GET, "/clubs/$clubId")
-
-val response: Response = app(request)
-// Then: The response should be OK with the club data
-assertEquals(Status.OK, response.status)
-```
-
 
 ## Revisão de Grupo
 - Cada Grupo entrará na sua BreakDown Room
@@ -126,33 +113,12 @@ assertEquals(Status.OK, response.status)
         - WebApi
         - Services
         - Data
-        - Entidades de Dominio
-        - DTOs
+        - Entidades de Dominio (next)
+        - DTOs (next)
     - Testes
-    - Modelo de dados: Memória
+    - Modelo de dados: Memória / BD
     - Definição dos caminhos e metodos HTTP
     - Participação
-
-
-
-
-<img src="https://www.isel.pt/sites/default/files/NoPath%20-%20Copy%402x_0.png" width="75" height="50">
-
-<br>
-
-## Revisão
-- Data Entrega 29/03
-- Relatório .md da pasta docs
-- API é para documentarem formato openAPI
-- Paginação poderá ficar para após sábado
-- Repositório em memória e Database
-
-- Security Filters Http4K
-[https://www.http4k.org/howto/secure_and_auth_http/](https://www.http4k.org/howto/secure_and_auth_http/)
-
-
-
-
 
 
 
