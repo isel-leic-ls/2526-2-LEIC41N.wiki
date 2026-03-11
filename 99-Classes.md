@@ -29,7 +29,7 @@
 1. **Arquitetura Alto nivel** - Layers (webapi -> services --> data)
 1. **Estrutura Alto nivel** - [Info](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1#guidelines-for-design-and-implementation)
 
-## API
+## API - Revisão
 1. **REST**
 1. **JSON**
 1. **PATH Variables**
