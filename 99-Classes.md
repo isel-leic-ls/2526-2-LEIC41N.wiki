@@ -9,20 +9,22 @@
 ## Sumário
   1.  Enunciado do trabalho
   1.  Recomendações sobre o trabalho
-   
+  1. http4k
+  1. Data Domains
+  1. DTO
+  1. Data Mappers
+  1. Estrutura do projeto
+
+## Estrutura da aplicação
+1. [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1)
+1. Recomendações
+
     * Postgres
     * Paginação (menos prioritário)
     * Price predictor (regressão linear, LLM, AI outro, calculo pode ser parcial, Justificação do modelo seguido...)
     * Token de autenticação
     * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
-  3. http4k
-  4. Data Domains
-  5. DTO
-  5. Data Mappers
-  6. Estrutura do projeto
 
-## Estrutura da aplicação
-1. [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-1)
 1. **Arquitetura Alto nivel** - Layers (webapi -> services --> data)
 1. **Estrutura Alto nivel** - Packages e dependencias
 
