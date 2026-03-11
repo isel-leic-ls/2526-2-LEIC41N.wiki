@@ -9,11 +9,12 @@
 ## Sumário
   1.  Enunciado do trabalho
   1.  Recomendações sobre o trabalho
-   * Postgres
-   * Paginação (menos prioritário)
-   * Price predictor (regressão linear, LLM, AI outro, calculo pode ser parcial, Justificação do modelo seguido...)
-   * Token de autenticação
-   * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
+   
+    * Postgres
+    * Paginação (menos prioritário)
+    * Price predictor (regressão linear, LLM, AI outro, calculo pode ser parcial, Justificação do modelo seguido...)
+    * Token de autenticação
+    * Permissões standard (todos vem tudo, apenas o proprio pode alterar e modificar)
   3. http4k
   4. Data Domains
   5. DTO
