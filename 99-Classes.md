@@ -12,6 +12,54 @@
 
 ***
 
+## Estruturas de dados
+![](https://github.com/isel-leic-ls/FSTN/blob/main/images/packages.png)
+
+* Entidades de Dominio
+```kotlin
+class User(
+    val id: Long,
+    val name: String
+)
+```
+
+
+* Data Transfer Object (DTO)
+```kotlin
+data class UserCreateRequest(
+    val name: String
+)
+
+fun UserCreateRequest.toEntity() = User(
+    name = name
+)
+
+data class UserUpdateRequest(
+    val name: String
+)
+
+fun UserUpdateRequest.toEntity(id: Long) = User(
+    id = id,
+    name = name
+)
+
+// RESPONSE
+
+data class UserResponse(
+    val id: Long,
+    val name: String
+)
+
+fun User.toResponse() = UserResponse(
+    id = id,
+    name = name
+)
+```
+
+
+
+***
+
 # 11/03/2026 | Class #04
 ## Sumário
   1.  Enunciado do trabalho
