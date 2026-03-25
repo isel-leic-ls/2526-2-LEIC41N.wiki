@@ -5,6 +5,13 @@
 
 ***
 
+# 25/03/2026 | Class #04
+## Sumário
+  1. Data Transformation Objects (DTOs)
+  1. Trabalho Grupo
+
+***
+
 # 11/03/2026 | Class #04
 ## Sumário
   1.  Enunciado do trabalho
