@@ -7,7 +7,7 @@
 # 01/04/2026 | Class #06
 ## Sumário
   1. Status do Trabalho
-  1. Enunciado Fase 2
+  1. Enunciado Fase II
   1. SPA ; DOM
 
 ## Status do Trabalho
@@ -24,6 +24,14 @@ via the creation of a 0.1.0 tag on the GitHub repository.
 ***
 ## Enunciado Fase 2
 [https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2)
+
+## Conceitos
+* Modelo SPA
+* Carregamento de estáticos "org.http4k.routing.singlePageApp"
+
+
+***
+
 
 # 25/03/2026 | Class #05
 ## Sumário
