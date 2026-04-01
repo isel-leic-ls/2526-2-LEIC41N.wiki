@@ -10,10 +10,20 @@
   1. Enunciado Fase 2
   1. SPA ; DOM
 
-## Estruturas de dados
+## Status do Trabalho
+The project must be delivered until end of week 5,
+via the creation of a 0.1.0 tag on the GitHub repository.
+
+* G1: OK
+* G2: OK
+* G3: OK
+* G4: OK
+* G5: OK
+* G6: OK
 
 ***
-
+## Enunciado Fase 2
+[https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2)
 
 # 25/03/2026 | Class #05
 ## Sumário
