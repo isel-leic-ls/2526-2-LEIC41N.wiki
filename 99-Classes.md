@@ -31,14 +31,15 @@ via the creation of a 0.1.0 tag on the GitHub repository.
 * Modelo SPA
 * Modelo DOM
 * Fase II (checklist de )
-  ** Carregamento de estáticos "org.http4k.routing.singlePageApp"
-  ** dom getElementById
-  ** Estrutura: view (router, handler view, business logic) 
-  ** div mainContent 
-  ** addEventListener
-  ** load, hashchange
-  ** dom replaceChildren
-  ** javascript fetch
+  * Carregamento de estáticos "org.http4k.routing.singlePageApp"
+  * dom getElementById
+  * Estrutura: (index, router, handlers, business logic) 
+  * div mainContent 
+  * addEventListener
+  * load, hashchange
+  * getRouteHandler
+  * dom replaceChildren
+  * javascript fetch
   
 ***
 
