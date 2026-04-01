@@ -23,13 +23,23 @@ via the creation of a 0.1.0 tag on the GitHub repository.
 
 ***
 ## Enunciado Fase 2
-[https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2)
+* [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2)
+
 
 ## Conceitos
+* Cache (retrieving house details)
 * Modelo SPA
-* Carregamento de estáticos "org.http4k.routing.singlePageApp"
-
-
+* Modelo DOM
+* Fase II (checklist de )
+  ** Carregamento de estáticos "org.http4k.routing.singlePageApp"
+  ** dom getElementById
+  ** Estrutura: view (router, handler view, business logic) 
+  ** div mainContent 
+  ** addEventListener
+  ** load, hashchange
+  ** dom replaceChildren
+  ** javascript fetch
+  
 ***
 
 
