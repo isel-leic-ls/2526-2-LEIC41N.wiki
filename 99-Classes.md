@@ -4,8 +4,18 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 ***
+# 01/04/2026 | Class #06
+## Sumário
+  1. Status do Trabalho
+  1. Enunciado Fase 2
+  1. SPA ; DOM
 
-# 25/03/2026 | Class #04
+## Estruturas de dados
+
+***
+
+
+# 25/03/2026 | Class #05
 ## Sumário
   1. Data Transformation Objects (DTOs)
   1. Trabalho em Grupo - Fase I
