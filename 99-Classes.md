@@ -41,6 +41,9 @@ via the creation of a 0.1.0 tag on the GitHub repository.
   * dom replaceChildren
   * javascript fetch
   
+## Enunciado Fase 2 - Again !!!
+* [Enunciado](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-2)
+
 ***
 
 
