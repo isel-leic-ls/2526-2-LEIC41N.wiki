@@ -8,7 +8,9 @@
 ## Sumário
   1. Evaluation (90 m) - [Check Example](https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/369a823b4e37ccba3873548c8ec5559f6a162e81/Ficha-Exemplo.pdf)
   1. Group Demonstrations (15m each | Total 90m) - [Check Guide](https://github.com/isel-leic-ls/2526-2-common/wiki/Demonstration)
+  1. Forms ; Events
   1. Kind Reminder:
+   *  Next class will be remote: 13/05
    *  Phase 3 to be deliverable: 23/05
    *  Phase 4 to be deliverable: 06/06
    *  Project discussions      : 08/06 - 19/06
