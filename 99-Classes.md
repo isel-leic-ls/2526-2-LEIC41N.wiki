@@ -4,6 +4,14 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 ***
+# 06/05/2026
+## Sumário
+  1. Evaluation (90 m) - check example
+  1. Grup
+  1. SPA ; DOM
+
+
+***
 # 01/04/2026 | Class #06
 ## Sumário
   1. Status do Trabalho
