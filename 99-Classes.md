@@ -6,7 +6,11 @@
 ***
 # 06/05/2026
 ## Sumário
-  1. Evaluation (90 m) - [Check Example](https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/369a823b4e37ccba3873548c8ec5559f6a162e81/Ficha-Exemplo.pdf)
+  1. Evaluation (90 m)
+     [variante.1](https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/0bbfd59efb07b2e6d15376beda63ee793eafe260/doc/Ficha-Variante1.pdf);
+     [variante.2](https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/0bbfd59efb07b2e6d15376beda63ee793eafe260/doc/Ficha-Variante2.pdf);
+     [variante.3](https://github.com/isel-leic-ls/2526-2-LEIC41N/blob/0bbfd59efb07b2e6d15376beda63ee793eafe260/doc/Ficha-Variante3.pdf)
+     
   1. Group Demonstrations (15m each | Total 90m) - [Check Guide](https://github.com/isel-leic-ls/2526-2-common/wiki/Demonstration)
   1. Forms ; Events
   1. Kind Reminder:
