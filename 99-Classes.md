@@ -32,11 +32,23 @@
      1. Browser local Storage
      1. Javascript variable
   5. Hosting em Render
-     1. Arquitetura (App, Registry, Render)
+     1. Arquitetura (Docker, App, Registry, Render)
      1. [Checklist](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-4#hosting-on-render)
 
 ```
+git clone https://github.com/isel-leic-ls/2526-2-common.git
 docker login
+
+# build app
+./gradlew build
+
+# Build Image
+docker build -t fstn75/img-ls-2526-2-leic41n-g00 .
+docker push fstn75/img-ls-2526-2-leic41n-g00
+
+# WebService
+docker.io/fstn75/img-ls-2526-2-leic41n-g00
+
 ```
 
 
