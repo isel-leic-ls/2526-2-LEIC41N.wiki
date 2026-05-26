@@ -13,7 +13,7 @@
   1. What's next?
      1. Última aula: 03/06/2026
      1. Data entrega: 13/06/2026
-     1. Semana de discussões
+     1. Semana de discussões: 15/06 a 19/06
   1. Gestão de sessões
      1. Http Stateless
      1. cookie
