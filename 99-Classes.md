@@ -6,7 +6,8 @@
 ***
 # 27/05/2026
 ## Sumário
-     1. Enunciado fase 4
+
+  1. Enunciado fase 4
      1. Novas operações - Gestão users e autenticação
      1. Refactoring
      1. Report
