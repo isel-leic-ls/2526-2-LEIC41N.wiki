@@ -6,7 +6,7 @@
 ***
 # 27/05/2026
 ## Sumário
-  1. Enunciado fase 4
+     1. Enunciado fase 4
      1. Novas operações - Gestão users e autenticação
      1. Refactoring
      1. Report
@@ -14,6 +14,7 @@
      1. Última aula: 03/06/2026
      1. Data entrega: 13/06/2026
      1. Semana de discussões: 15/06 a 19/06
+
   1. Gestão de sessões
      1. Http Stateless
      1. cookie
