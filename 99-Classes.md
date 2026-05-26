@@ -15,15 +15,6 @@
      1. Última aula: 03/06/2026
      1. Data entrega: 13/06/2026
      1. Semana de discussões: 15/06 a 19/06
-  1. Gestão de sessões
-     1. Http Stateless
-     1. cookie
-     1. Browser local Storage
-     1. Javascript variable
-  1. Hosting em Render
-     1. Arquitetura
-     1. [Checklist](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-4#hosting-on-render)
-
 
 | Dia/Hora | Grupo |
 | ------------- | ------------- |
@@ -34,6 +25,18 @@
 | 17/06 19:00 | G3 |
 | 17/06 19:30 | G2 |
 | 17/06 20:00 | G1 |
+
+  3. Gestão de sessões
+     1. Http Stateless
+     1. cookie
+     1. Browser local Storage
+     1. Javascript variable
+  5. Hosting em Render
+     1. Arquitetura
+     1. [Checklist](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-4#hosting-on-render)
+
+
+
 
 ***
 # 06/05/2026
