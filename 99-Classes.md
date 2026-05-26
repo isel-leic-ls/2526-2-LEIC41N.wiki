@@ -4,6 +4,26 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 ***
+# 27/05/2026
+## Sumário
+  1. Enunciado fase 4
+     1. Novas operações - Gestão users e autenticação
+     1. Refactoring
+     1. Report
+  1. Gestão de sessões
+     1. Http Stateless
+     1. cookie
+     1. Browser local Storage
+     1. Javascript variable
+  1. Hosting em Render
+     1. Arquitetura
+     1. [Checklist](https://github.com/isel-leic-ls/2526-2-common/wiki/Phase-4#hosting-on-render)
+  1. What's next?
+     1. Última aula: 03/06/2026
+     1. Data entrega: 13/06/2026
+     1. Semana de discussões
+
+***
 # 06/05/2026
 ## Sumário
   1. Evaluation (90 m)
