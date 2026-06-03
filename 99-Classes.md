@@ -4,6 +4,29 @@
 <img src="https://www.isel.pt/themes/gavias_unix/images/01_ISEL-Logotipo-RGB_Horizontal-Principal-900.png" width="35%" height="35%">
 
 ***
+# 03/06/2026
+## Sumário
+
+  1. Hoje - Suporte e esclarecimento de dúvidas para conclusão do trabalho.
+  1. What's next?
+     1. Data entrega: 13/06/2026
+     1. Semana de discussões: 08/06 a 20/06
+        - em situações excecionais poderemos incluir sábado
+        - Para os grupos que terminem antes do dia 13, podemos antecipar as discussões.
+
+| Dia/Hora | Grupo |
+| ------------- | ------------- |
+| xx/06 xx:00 | G1 |
+| xx/06 xx:30 | G2 |
+| xx/06 xx:00 | G3 |
+| ------------- | ------------- |
+| xx/06 xx:00 | G4 |
+| xx/06 xx:30 | G5 |
+| xx/06 xx:00 | G6 |
+
+
+
+***
 # 27/05/2026
 ## Sumário
 
